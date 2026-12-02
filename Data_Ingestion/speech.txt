@@ -1,0 +1,13 @@
+There's no sure bet in this match, or in any football match. A "sure" label is how people end up staking too much, so I won't give you one.
+
+The lowest-variance option on your screen is Draw or Liverpool at 1.21. My estimate is about 78% (54% Liverpool plus 24% draw), so it loses roughly 1 time in 4 or 5. That's a high hit rate, but it's still not safe, because a single Everton win loses the whole stake. Everton have a home record worth respecting, and Liverpool are missing Gakpo and Gravenberch.
+
+It also isn't good value. At 1.21 you need about 82.6% to break even, and my model says 78%, which is roughly -5% expected value. Taking it means paying extra for comfort, and a few losses at that price wipe out many wins.
+
+If you must have action, here is the only way I'd do it:
+
+Draw or Liverpool at 1.21: safest by hit rate, slightly negative value. Stake 1% of bankroll at most.
+Under 3 at 1.91: the only market where I saw a possible edge. It's fragile, since it rests on a goals estimate I couldn't back with xG, so stake 0.5% or less.
+Don't combine them. They don't overlap well, and stacking markets just multiplies the margin you pay.
+
+My verdict is still NO BET. If you need to place something, treat it as entertainment money you can afford to lose entirely, and never as a way to recover earlier losses or to raise stakes after a win.

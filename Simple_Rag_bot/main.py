@@ -15,7 +15,7 @@ from langchain_core.tools.retriever import create_retriever_tool
 from langchain.agents import create_agent
 
 
-CHUNK_SIZE = 256
+CHUNK_SIZE = 2500
 
 #loading the codebase as documents
 def load_codebase(repo_path: str) -> list:
@@ -47,7 +47,7 @@ def build_agent(vector_store: Chroma):
     )
     #initilize the llm
     llm = ChatGroq(
-        model_name="llama-3.3-70b-versatile",
+        model_name="openai/gpt-oss-120b",
         temperature=0.7
     )
     return create_agent(
@@ -65,7 +65,7 @@ if __name__ == "__main__":
 
     parser.add_argument(
         "--repo",
-        default=str(Path(__file__).parent.parent / "sample_proj")
+        default=str(Path(__file__).parent.parent / "Lib_system")
     )
 
     args = parser.parse_args()

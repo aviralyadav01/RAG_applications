@@ -4,12 +4,15 @@ langchain-core>=1.6.3
 python-dotenv
 langchain
 langgraph
-langchain-huggingface
+langchain-docling
 langchain-text-splitters
 langchain-chroma
+
+
 chromadb
-sentence-transformers
 
-
+#Embedding Models
+langchain-huggingface
+sentence-transformers 
 
 
