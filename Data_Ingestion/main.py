@@ -1,8 +1,11 @@
 from langchain_docling.loader import DoclingLoader
 
-loader = DoclingLoader('speech.txt')
+FILE_PATH = "vouch_review_paper.pdf"
+
+loader = DoclingLoader(file_path=FILE_PATH)
 documents = loader.load()
 
-for doc in documents:
-    print(doc.page_content)
-    print(doc.metadata)
+print(type(documents))
+
+
+

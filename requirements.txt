@@ -4,8 +4,21 @@ langchain-core>=1.6.3
 python-dotenv
 langchain
 langgraph
+
+
+ipykernel
+
+
+
+#to load the data
 langchain-docling
+docling-slim[format-markdown] #for loading markdown files 
+docling-slim[format-pdf-docling]
+
+# from splitting the documents into chunks ( CHUNKING)
 langchain-text-splitters
+
+# Vector Store Database 
 langchain-chroma
 
 
@@ -15,4 +28,9 @@ chromadb
 langchain-huggingface
 sentence-transformers 
 
+#For Cosine Similarity function 
+scikit-learn
 
+
+#beautifulSoup
+bs4
