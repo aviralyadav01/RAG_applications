@@ -51,7 +51,7 @@ def build_agent(vector_store: Chroma):
         temperature=0.7
     )
     return create_agent(
-        llm , tools = [retriever_tool],
+        llm , tools  = [retriever_tool],
         system_prompt=(
                "You are a senior engineer. Always use search_codebase before answering. "
                "Reference specific file and function names. "

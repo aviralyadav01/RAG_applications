@@ -18,7 +18,7 @@ model = SentenceTransformer("all-MiniLM-L6-v2")
 
 text = """
 LangChain is a framework for building applications with LLMs.
-Langchain provides modular abstractions to combine LLMs with tools like OpenAI and Pinecone
+Langchain provides modular abstractions to combine LLMs with tools like OpenAI and Pinecone .
 You can create chains, agents, memory, and retrievers.
 The Eiffel Tower is located in Paris.
 France is a popular tourist destination.
