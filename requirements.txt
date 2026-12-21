@@ -4,6 +4,7 @@ langchain-core>=1.6.3
 python-dotenv
 langchain
 langgraph
+langchain-community
 
 
 ipykernel
@@ -17,11 +18,10 @@ docling-slim[format-pdf-docling]
 
 # from splitting the documents into chunks ( CHUNKING)
 langchain-text-splitters
+langchain-experimental  #semantic chunker present in this
 
 # Vector Store Database 
 langchain-chroma
-
-
 chromadb
 
 #Embedding Models
